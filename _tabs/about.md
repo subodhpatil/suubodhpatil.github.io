@@ -1,6 +1,7 @@
 ---
 # the default layout is 'page'
 icon: fas fa-info-circle
+description: Meet Subodh Patil, a security architect in Stuttgart who writes about accountability for enterprise AI, cloud infrastructure, and data protection.
 order: 4
 ---
 
