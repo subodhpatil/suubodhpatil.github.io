@@ -32,4 +32,4 @@ To try this, the original article suggested the following:
 
 The original article discussed using portal settings to avoid storing sensitive values in a project's `web.config` and changing that file with each publication. Portal access alone is not a complete secrets-management strategy: use current guidance on access controls and dedicated secret stores for sensitive values.
 
-The article originally also appeared on [MSDN Blogs](http://blogs.msdn.com/b/subodhpatil/archive/2013/08/02/importance-app-settings-in-azure-website-portal.aspx).
+The article originally also appeared on [MSDN Blogs](https://blogs.msdn.com/b/subodhpatil/archive/2013/08/02/importance-app-settings-in-azure-website-portal.aspx).
