@@ -9,11 +9,22 @@ permalink: /retrospective/
 <div style="max-width: 760px;">
 
 <p style="font-size: 1.05rem; line-height: 1.7; color: var(--text-muted-color, #888); margin-bottom: 2rem;">
-Before this blog, I wrote for <strong>Envision</strong> — an internal magazine I edited at 
+Before this blog, I wrote technical articles on <a href="https://subodhpatil.wordpress.com/">WordPress</a> and for <strong>Envision</strong> — an internal magazine I edited at
 <a href="https://envision-decosindia.blogspot.com" target="_blank">Decos India</a> in 2011. 
 It covered technology, culture, and life inside a growing software company. These articles are 
-preserved here from the original Blogspot publication — a small window into where the writing started.
+preserved here alongside my WordPress articles — a small window into where the writing started.
 </p>
+
+<h2>From WordPress</h2>
+<p>Technical articles from 2013–2015, preserved as historical snapshots. The platforms and instructions may have changed.</p>
+<ul>
+  <li><a href="/posts/install-arr-on-azure-paas-vm/">Install ARR on Azure PaaS VM</a> — March 12, 2015 · <a href="https://subodhpatil.wordpress.com/2015/03/12/install-arr-on-azure-paas-vm/">Original on WordPress</a></li>
+  <li><a href="/posts/elastic-search-head-plugin-legends/">Elastic search head plugin legends</a> — February 20, 2015 · <a href="https://subodhpatil.wordpress.com/2015/02/20/elastic-search-head-plugin-legends/">Original on WordPress</a></li>
+  <li><a href="/posts/enable-sa-login-on-sql-server-azure-vm/">Enable ‘sa’ login on SQL Server installation done from Azure VM gallery</a> — September 6, 2014 · <a href="https://subodhpatil.wordpress.com/2014/09/06/enable-sa-login-on-sql-server-installation-done-from-azure-vm-gallary/">Original on WordPress</a></li>
+  <li><a href="/posts/importance-of-app-settings-in-azure-websites/">Importance of app settings in Azure websites</a> — August 2, 2013 · <a href="https://subodhpatil.wordpress.com/2013/08/02/importance-of-app-settings-in-azure-websites/">Original on WordPress</a></li>
+</ul>
+
+<h2>From Envision</h2>
 
 <!-- ── Speed Up Your Website ── -->
 <div style="border: 1px solid var(--border-color, #333); border-radius: 10px; padding: 1.4rem 1.6rem; margin-bottom: 1.4rem; background: var(--card-bg, transparent);">
